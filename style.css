@@ -1,0 +1,16 @@
+:root{
+  --blue:#0b5cab;
+  --blue-600:#0a4d90;
+  --green:#1da562;
+  --green-700:#178153;
+  --text:#0f172a;
+  --muted:#475569;
+  --bg:#f6f9fb;
+  --card:#ffffff;
+  --ring:rgba(11,92,171,.15);
+  --shadow:0 12px 30px rgba(2,8,23,.06);
+  --radius:16px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,"Helvetica Neue",Arial,"Noto Sans";color:var(--text);background:var(--bg);line-height:1.55}
